@@ -1,6 +1,12 @@
 # JoJo – AI-Powered Personal Note Taker & Productivity Assistant
 
 > **Tagline:** You speak. JoJo organizes. You ask. JoJo remembers.
+- Voice-based commands.
+- Meeting summarization.
+- Automatic action-item extraction.
+- Long-term memory and context retrieval.
+- AI agents that can perform tasks.
+- MCP integration.
 
 ## 1. Project Overview
 
